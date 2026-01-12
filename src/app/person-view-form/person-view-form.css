@@ -1,0 +1,77 @@
+.body{
+    
+    background: #efefe2;
+     min-height: 100vh;
+     width: 100%;  
+     display: flex;
+}
+.person-table {
+  background: rgb(196, 216, 219);
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(234, 8, 8, 0.12);
+  overflow-x: auto;
+  padding: 10px;
+}
+
+.person-table th {
+  background: linear-gradient(135deg,#386694, #cddce8);
+  color:black;
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.person-table td {
+  padding: 2px 14px;
+  font-size: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+.btn {
+  padding: 5px 10px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn.edit {
+  background: linear-gradient(135deg, #1976d2, #42a5f5);
+  color: #fff;
+}
+
+.btn.edit:hover {
+  transform: translateY(-2px);
+  background: forestgreen;
+}
+
+.btn.delete {
+  background: linear-gradient(100deg, #1976d2, #42a5f5);
+  color: #fff;
+
+}
+
+.btn.delete:hover {
+  background: #b82727;
+  transform:translateY(-2px);
+
+}
+
+.btn.add{
+     background: linear-gradient(135deg, #1976d2, #42a5f5);
+  color: #fff;
+}
+
+.btn.add:hover{
+    transform: translateX(10px);
+    animation: slide 0.6ms reverse ;
+}
+
+@keyframes slide {
+    to {
+    transform: translateX(0px);
+  }
+}

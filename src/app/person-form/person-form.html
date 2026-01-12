@@ -1,0 +1,220 @@
+<div class="min-h-screen bg-gradient-to-bl from-indigo-600 via-purple-600 to-pink-500">
+
+  <!-- Top Logo -->
+  <div class="flex justify-start px-4 py-4">
+    <img src="bg.jpg" class="w-10 h-10 rounded-full shadow-lg" />
+  </div>
+
+  <!-- Center Form -->
+  <div class="flex items-center justify-center">
+    <div class="backdrop-blur-lg bg-white/20 border border-white/30
+                shadow-3xl rounded-3xl p-10 w-full max-w-2xl">
+
+      <!-- Title -->
+      <h2 class="text-3xl font-extrabold text-center text-white mb-2">
+        {{ person?.id ? 'Edit Person' : 'Add Person' }}
+      </h2>
+      <p class="text-center text-white/80 mb-8">
+        Enter person details below
+      </p>
+
+      <input type="hidden" [(ngModel)]="person.id" />
+
+      <!-- Grid Form -->
+      <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4">
+
+        <!-- Name -->
+        <div>
+          <label class="text-sm font-semibold text-white mb-1">
+            Name
+          </label>
+          <input [(ngModel)]="person.name"
+            placeholder="Enter name"
+            class="w-full px-4 py-3 rounded-xl bg-white/90 text-gray-800
+                   focus:outline-none focus:ring-4 focus:ring-purple-400
+                   shadow-inner" />
+        </div>
+
+        <!-- Email -->
+        <div>
+          <label class="text-sm font-semibold text-white mb-1">
+            Email
+          </label>
+          <input [(ngModel)]="person.email"
+            placeholder="Enter email"
+            class="w-full px-4 py-3 rounded-xl bg-white/90 text-gray-800
+                   focus:outline-none focus:ring-4 focus:ring-purple-400
+                   shadow-inner" />
+        </div>
+
+        <!-- Phone -->
+        <div>
+          <label class="text-sm font-semibold text-white mb-1">
+            Phone
+          </label>
+          <input [(ngModel)]="person.phone"
+            placeholder="Enter phone"
+            class="w-full px-4 py-3 rounded-xl bg-white/90 text-gray-800
+                   focus:outline-none focus:ring-4 focus:ring-purple-400
+                   shadow-inner" />
+        </div>
+
+        <!-- Address -->
+        <div>
+          <label class="text-sm font-semibold text-white mb-1">
+            Address Line 1
+          </label>
+          <input [(ngModel)]="person.address_line1"
+            placeholder="Address line 1"
+            class="w-full px-4 py-3 rounded-xl bg-white/90 text-gray-800
+                   focus:outline-none focus:ring-4 focus:ring-purple-400
+                   shadow-inner" />
+        </div>
+
+        <!-- Street -->
+        <div>
+          <label class="text-sm font-semibold text-white mb-1">
+            Street
+          </label>
+          <input [(ngModel)]="person.street"
+            placeholder="Street"
+            class="w-full px-4 py-3 rounded-xl bg-white/90 text-gray-800
+                   focus:outline-none focus:ring-4 focus:ring-purple-400
+                   shadow-inner" />
+        </div>
+
+        <!-- City -->
+        <div>
+          <label class="text-sm font-semibold text-white mb-1">
+            City
+          </label>
+          <input [(ngModel)]="person.city"
+            placeholder="City"
+            class="w-full px-4 py-3 rounded-xl bg-white/90 text-gray-800
+                   focus:outline-none focus:ring-4 focus:ring-purple-400
+                   shadow-inner" />
+        </div>
+
+        <!-- State -->
+        <div>
+          <label class="text-sm font-semibold text-white mb-1">
+            State
+          </label>
+          <input [(ngModel)]="person.state"
+            placeholder="State"
+            class="w-full px-4 py-3 rounded-xl bg-white/90 text-gray-800
+                   focus:outline-none focus:ring-4 focus:ring-purple-400
+                   shadow-inner" />
+        </div>
+
+        <!-- Role -->
+        <div>
+          <label class="text-sm font-semibold text-white mb-1">
+            Role
+          </label>
+          <input [(ngModel)]="person.role"
+            placeholder="Role"
+            class="w-full px-4 py-3 rounded-xl bg-white/90 text-gray-800
+                   focus:outline-none focus:ring-4 focus:ring-purple-400
+                   shadow-inner" />
+        </div>
+
+        <!-- Department -->
+        <div class="">
+          <label class="text-sm font-semibold text-white mb-1">
+            Department
+          </label>
+          <input [(ngModel)]="person.department"
+            placeholder="Department"
+            class="w-full px-4 py-3 rounded-xl bg-white/90 text-gray-800
+                   focus:outline-none focus:ring-4 focus:ring-purple-400
+                   shadow-inner" />
+        </div>
+
+      </div>
+
+      <!-- Buttons -->
+      <div class="flex justify-center gap-6 mt-10">
+        <button (click)="save()"
+          class="w-30 py-3 !rounded-full text-gray-950 font-bold tracking-wide
+             bg-gradient-to-r from-purple-600 to-pink-200
+             hover:scale-105 hover:shadow-xl
+             transition duration-300 cursor-pointer">
+          Save
+        </button>
+
+        <button (click)="clear()"
+          class="w-30 py-3 !rounded-full text-gray-950 font-bold tracking-wide
+             bg-gradient-to-r from-purple-600 to-pink-200
+             hover:scale-105 hover:shadow-xl
+             transition duration-300 cursor-pointer">
+          Clear
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- <div class="body">
+  <div class="flex justify-start px-2 py-2 " ><img src="bg.jpg" class=" w-20 h-20 rounded-full border-2 border-blue-500 shadow-lg "></div>
+<div class="person-form">
+  <h2>{{ person?.id ? 'Edit Person' : 'Add Person' }}</h2>
+
+  <input type="hidden" [(ngModel)]="person.id" />
+
+  <div class="form-row">
+    <label>Name</label>
+    <input placeholder="Name" [(ngModel)]="person.name" />
+  </div>
+
+  <div class="form-row">
+    <label>Email</label>
+    <input placeholder="Email" [(ngModel)]="person.email" />
+  </div>
+
+  <div class="form-row">
+    <label>Phone</label>
+    <input placeholder="Phone" [(ngModel)]="person.phone" />
+  </div>
+
+  <div class="form-row">
+    <label>Address Line 1</label>
+    <input placeholder="Address Line 1" [(ngModel)]="person.address_line1" />
+  </div>
+
+  <div class="form-row">
+    <label>Street</label>
+    <input placeholder="Street" [(ngModel)]="person.street" />
+  </div>
+
+  <div class="form-row">
+    <label>City</label>
+    <input placeholder="City" [(ngModel)]="person.city" />
+  </div>
+
+  <div class="form-row">
+    <label>State</label>
+    <input placeholder="State" [(ngModel)]="person.state" />
+  </div>
+
+  <div class="form-row">
+    <label>Role</label>
+    <input placeholder="Role" [(ngModel)]="person.role" />
+  </div>
+
+  <div class="form-row">
+    <label>Department</label>
+    <input placeholder="Department" [(ngModel)]="person.department" />
+  </div>
+
+  <div class="form-actions relative">
+    <button class="btn primary " (click)="save()">Save</button>
+    <button class="btn secondary" (click)="clear()">Clear</button>
+  </div>
+</div>
+</div> -->
+

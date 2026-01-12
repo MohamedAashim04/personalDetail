@@ -1,0 +1,46 @@
+<div class="body">
+  <div>
+  <table >
+  <div class="person-table ">
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Phone</th>
+    <th>Address Line 1</th>
+    <th>Street</th>
+    <th>City</th>
+    <th>State</th>
+    <th>Role</th>
+    <th>Department</th>
+    <th>Action</th>
+  </tr>
+  <tr *ngFor="let p of persons">
+    <td>{{p.id}}</td>
+    <td>{{p.name}}</td>
+    <td>{{p.email}}</td>
+    <td>{{p.phone}}</td>
+    <td>{{p.address_line1}}</td>
+    <td>{{p.street}}</td>
+    <td>{{p.city}}</td>
+    <td>{{p.state}}</td>
+    <td>{{p.role}}</td>
+    <td>{{p.department}}</td>
+    
+    <td>
+      <div class="action">
+      <button class="btn edit" (click)="edit(p.id)">Edit</button>
+      <button class="btn delete" (click)="delete(p.id)">Delete</button>
+   </div> 
+  </td>
+  </tr>
+</div>
+</table>
+
+<br />
+
+<button class="btn add" (click)="addNew()">Add New Person</button>
+</div>
+
+</div>
+
